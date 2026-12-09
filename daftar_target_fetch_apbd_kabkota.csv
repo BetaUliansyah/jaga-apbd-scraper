@@ -1,0 +1,509 @@
+tahun,kodewilayah,kodesubwilayah,kodepemda,namapemda,provinsi,status_fetch
+2026,01.00,01.01,01.01,Kab. Aceh Barat,Provinsi Aceh,sudah berhasil
+2026,01.00,01.17,01.17,Kab. Aceh Barat Daya,Provinsi Aceh,sudah berhasil
+2026,01.00,01.02,01.02,Kab. Aceh Besar,Provinsi Aceh,sudah berhasil
+2026,01.00,01.18,01.18,Kab. Aceh Jaya,Provinsi Aceh,sudah berhasil
+2026,01.00,01.03,01.03,Kab. Aceh Selatan,Provinsi Aceh,sudah berhasil
+2026,01.00,01.04,01.04,Kab. Aceh Singkil,Provinsi Aceh,sudah berhasil
+2026,01.00,01.20,01.20,Kab. Aceh Tamiang,Provinsi Aceh,sudah berhasil
+2026,01.00,01.05,01.05,Kab. Aceh Tengah,Provinsi Aceh,sudah berhasil
+2026,01.00,01.06,01.06,Kab. Aceh Tenggara,Provinsi Aceh,sudah berhasil
+2026,01.00,01.07,01.07,Kab. Aceh Timur,Provinsi Aceh,sudah berhasil
+2026,01.00,01.08,01.08,Kab. Aceh Utara,Provinsi Aceh,sudah berhasil
+2026,01.00,01.21,01.21,Kab. Bener Meriah,Provinsi Aceh,sudah berhasil
+2026,01.00,01.09,01.09,Kab. Bireuen,Provinsi Aceh,sudah berhasil
+2026,01.00,01.16,01.16,Kab. Gayo Lues,Provinsi Aceh,sudah berhasil
+2026,01.00,01.19,01.19,Kab. Nagan Raya,Provinsi Aceh,sudah berhasil
+2026,01.00,01.10,01.10,Kab. Pidie,Provinsi Aceh,sudah berhasil
+2026,01.00,01.22,01.22,Kab. Pidie Jaya,Provinsi Aceh,sudah berhasil
+2026,01.00,01.11,01.11,Kab. Simeulue,Provinsi Aceh,sudah berhasil
+2026,01.00,01.12,01.12,Kota Banda Aceh,Provinsi Aceh,sudah berhasil
+2026,01.00,01.14,01.14,Kota Langsa,Provinsi Aceh,sudah berhasil
+2026,01.00,01.15,01.15,Kota Lhokseumawe,Provinsi Aceh,sudah berhasil
+2026,01.00,01.13,01.13,Kota Sabang,Provinsi Aceh,sudah berhasil
+2026,01.00,01.23,01.23,Kota Subulussalam,Provinsi Aceh,sudah berhasil
+2026,22.00,22.01,22.01,Kab. Badung,Provinsi Bali,sudah berhasil
+2026,22.00,22.02,22.02,Kab. Bangli,Provinsi Bali,sudah berhasil
+2026,22.00,22.03,22.03,Kab. Buleleng,Provinsi Bali,sudah berhasil
+2026,22.00,22.04,22.04,Kab. Gianyar,Provinsi Bali,sudah berhasil
+2026,22.00,22.05,22.05,Kab. Jembrana,Provinsi Bali,sudah berhasil
+2026,22.00,22.06,22.06,Kab. Karangasem,Provinsi Bali,sudah berhasil
+2026,22.00,22.07,22.07,Kab. Klungkung,Provinsi Bali,sudah berhasil
+2026,22.00,22.08,22.08,Kab. Tabanan,Provinsi Bali,sudah berhasil
+2026,22.00,22.09,22.09,Kota Denpasar,Provinsi Bali,sudah berhasil
+2026,29.00,29.01,29.01,Kab. Bangka,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.06,29.06,Kab. Bangka Barat,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.04,29.04,Kab. Bangka Selatan,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.05,29.05,Kab. Bangka Tengah,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.02,29.02,Kab. Belitung,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.07,29.07,Kab. Belitung Timur,Provinsi Bangka Belitung,sudah berhasil
+2026,29.00,29.03,29.03,Kota Pangkal Pinang,Provinsi Bangka Belitung,sudah berhasil
+2026,28.00,28.01,28.01,Kab. Lebak,Provinsi Banten,sudah berhasil
+2026,28.00,28.02,28.02,Kab. Pandeglang,Provinsi Banten,sudah berhasil
+2026,28.00,28.03,28.03,Kab. Serang,Provinsi Banten,sudah berhasil
+2026,28.00,28.04,28.04,Kab. Tangerang,Provinsi Banten,sudah berhasil
+2026,28.00,28.05,28.05,Kota Cilegon,Provinsi Banten,sudah berhasil
+2026,28.00,28.07,28.07,Kota Serang,Provinsi Banten,sudah berhasil
+2026,28.00,28.06,28.06,Kota Tangerang,Provinsi Banten,sudah berhasil
+2026,28.00,28.08,28.08,Kota Tangerang Selatan,Provinsi Banten,sudah berhasil
+2026,07.00,07.01,07.01,Kab. Bengkulu Selatan,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.10,07.10,Kab. Bengkulu Tengah,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.02,07.02,Kab. Bengkulu Utara,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.05,07.05,Kab. Kaur,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.09,07.09,Kab. Kepahiang,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.08,07.08,Kab. Lebong,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.07,07.07,Kab. Mukomuko,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.03,07.03,Kab. Rejang Lebong,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.06,07.06,Kab. Seluma,Provinsi Bengkulu,sudah berhasil
+2026,07.00,07.04,07.04,Kota Bengkulu,Provinsi Bengkulu,sudah berhasil
+2026,12.00,12.01,12.01,Kab. Bantul,Provinsi DI Yogyakarta,sudah berhasil
+2026,12.00,12.02,12.02,Kab. Gunung Kidul,Provinsi DI Yogyakarta,sudah berhasil
+2026,12.00,12.03,12.03,Kab. Kulon Progo,Provinsi DI Yogyakarta,sudah berhasil
+2026,12.00,12.04,12.04,Kab. Sleman,Provinsi DI Yogyakarta,sudah berhasil
+2026,12.00,12.05,12.05,Kota Yogyakarta,Provinsi DI Yogyakarta,sudah berhasil
+2026,30.00,30.01,30.01,Kab. Boalemo,Provinsi Gorontalo,sudah berhasil
+2026,30.00,30.05,30.05,Kab. Bone Bolango,Provinsi Gorontalo,sudah berhasil
+2026,30.00,30.02,30.02,Kab. Gorontalo,Provinsi Gorontalo,sudah berhasil
+2026,30.00,30.06,30.06,Kab. Gorontalo Utara,Provinsi Gorontalo,sudah berhasil
+2026,30.00,30.04,30.04,Kab. Pohuwato,Provinsi Gorontalo,sudah berhasil
+2026,30.00,30.03,30.03,Kota Gorontalo,Provinsi Gorontalo,sudah berhasil
+2026,05.00,05.01,05.01,Kab. Batanghari,Provinsi Jambi,sudah berhasil
+2026,05.00,05.02,05.02,Kab. Bungo,Provinsi Jambi,sudah berhasil
+2026,05.00,05.03,05.03,Kab. Kerinci,Provinsi Jambi,sudah berhasil
+2026,05.00,05.04,05.04,Kab. Merangin,Provinsi Jambi,sudah berhasil
+2026,05.00,05.05,05.05,Kab. Muaro Jambi,Provinsi Jambi,sudah berhasil
+2026,05.00,05.06,05.06,Kab. Sarolangun,Provinsi Jambi,sudah berhasil
+2026,05.00,05.07,05.07,Kab. Tanjung Jabung Barat,Provinsi Jambi,sudah berhasil
+2026,05.00,05.08,05.08,Kab. Tanjung Jabung Timur,Provinsi Jambi,sudah berhasil
+2026,05.00,05.09,05.09,Kab. Tebo,Provinsi Jambi,sudah berhasil
+2026,05.00,05.10,05.10,Kota Jambi,Provinsi Jambi,sudah berhasil
+2026,05.00,05.11,05.11,Kota Sungai Penuh,Provinsi Jambi,sudah berhasil
+2026,10.00,10.01,10.01,Kab. Bandung,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.26,10.26,Kab. Bandung Barat,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.02,10.02,Kab. Bekasi,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.03,10.03,Kab. Bogor,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.04,10.04,Kab. Ciamis,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.05,10.05,Kab. Cianjur,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.06,10.06,Kab. Cirebon,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.07,10.07,Kab. Garut,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.08,10.08,Kab. Indramayu,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.09,10.09,Kab. Karawang,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.10,10.10,Kab. Kuningan,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.11,10.11,Kab. Majalengka,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.27,10.27,Kab. Pangandaran,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.12,10.12,Kab. Purwakarta,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.13,10.13,Kab. Subang,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.14,10.14,Kab. Sukabumi,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.15,10.15,Kab. Sumedang,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.16,10.16,Kab. Tasikmalaya,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.17,10.17,Kota Bandung,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.25,10.25,Kota Banjar,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.18,10.18,Kota Bekasi,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.19,10.19,Kota Bogor,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.24,10.24,Kota Cimahi,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.20,10.20,Kota Cirebon,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.21,10.21,Kota Depok,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.22,10.22,Kota Sukabumi,Provinsi Jawa Barat,sudah berhasil
+2026,10.00,10.23,10.23,Kota Tasikmalaya,Provinsi Jawa Barat,sudah berhasil
+2026,11.00,11.01,11.01,Kab. Banjarnegara,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.02,11.02,Kab. Banyumas,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.03,11.03,Kab. Batang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.04,11.04,Kab. Blora,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.05,11.05,Kab. Boyolali,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.06,11.06,Kab. Brebes,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.07,11.07,Kab. Cilacap,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.08,11.08,Kab. Demak,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.09,11.09,Kab. Grobogan,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.10,11.10,Kab. Jepara,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.11,11.11,Kab. Karanganyar,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.12,11.12,Kab. Kebumen,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.13,11.13,Kab. Kendal,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.14,11.14,Kab. Klaten,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.15,11.15,Kab. Kudus,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.16,11.16,Kab. Magelang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.17,11.17,Kab. Pati,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.18,11.18,Kab. Pekalongan,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.19,11.19,Kab. Pemalang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.20,11.20,Kab. Purbalingga,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.21,11.21,Kab. Purworejo,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.22,11.22,Kab. Rembang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.23,11.23,Kab. Semarang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.24,11.24,Kab. Sragen,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.25,11.25,Kab. Sukoharjo,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.26,11.26,Kab. Tegal,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.27,11.27,Kab. Temanggung,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.28,11.28,Kab. Wonogiri,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.29,11.29,Kab. Wonosobo,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.30,11.30,Kota Magelang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.31,11.31,Kota Pekalongan,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.32,11.32,Kota Salatiga,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.33,11.33,Kota Semarang,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.34,11.34,Kota Surakarta,Provinsi Jawa Tengah,sudah berhasil
+2026,11.00,11.35,11.35,Kota Tegal,Provinsi Jawa Tengah,sudah berhasil
+2026,13.00,13.01,13.01,Kab. Bangkalan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.02,13.02,Kab. Banyuwangi,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.03,13.03,Kab. Blitar,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.04,13.04,Kab. Bojonegoro,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.05,13.05,Kab. Bondowoso,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.06,13.06,Kab. Gresik,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.07,13.07,Kab. Jember,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.08,13.08,Kab. Jombang,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.09,13.09,Kab. Kediri,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.10,13.10,Kab. Lamongan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.11,13.11,Kab. Lumajang,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.12,13.12,Kab. Madiun,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.13,13.13,Kab. Magetan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.14,13.14,Kab. Malang,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.15,13.15,Kab. Mojokerto,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.16,13.16,Kab. Nganjuk,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.17,13.17,Kab. Ngawi,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.18,13.18,Kab. Pacitan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.19,13.19,Kab. Pamekasan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.20,13.20,Kab. Pasuruan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.21,13.21,Kab. Ponorogo,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.22,13.22,Kab. Probolinggo,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.23,13.23,Kab. Sampang,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.24,13.24,Kab. Sidoarjo,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.25,13.25,Kab. Situbondo,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.26,13.26,Kab. Sumenep,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.27,13.27,Kab. Trenggalek,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.28,13.28,Kab. Tuban,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.29,13.29,Kab. Tulungagung,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.38,13.38,Kota Batu,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.30,13.30,Kota Blitar,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.31,13.31,Kota Kediri,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.32,13.32,Kota Madiun,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.33,13.33,Kota Malang,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.34,13.34,Kota Mojokerto,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.35,13.35,Kota Pasuruan,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.36,13.36,Kota Probolinggo,Provinsi Jawa Timur,sudah berhasil
+2026,13.00,13.37,13.37,Kota Surabaya,Provinsi Jawa Timur,sudah berhasil
+2026,14.00,14.01,14.01,Kab. Bengkayang,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.03,14.03,Kab. Kapuas Hulu,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.13,14.13,Kab. Kayong Utara,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.04,14.04,Kab. Ketapang,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.14,14.14,Kab. Kubu Raya,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.02,14.02,Kab. Landak,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.12,14.12,Kab. Melawi,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.05,14.05,Kab. Mempawah,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.06,14.06,Kab. Sambas,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.07,14.07,Kab. Sanggau,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.11,14.11,Kab. Sekadau,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.08,14.08,Kab. Sintang,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.09,14.09,Kota Pontianak,Provinsi Kalimantan Barat,sudah berhasil
+2026,14.00,14.10,14.10,Kota Singkawang,Provinsi Kalimantan Barat,sudah berhasil
+2026,16.00,16.12,16.12,Kab. Balangan,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.01,16.01,Kab. Banjar,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.02,16.02,Kab. Barito Kuala,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.03,16.03,Kab. Hulu Sungai Selatan,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.04,16.04,Kab. Hulu Sungai Tengah,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.05,16.05,Kab. Hulu Sungai Utara,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.06,16.06,Kab. Kotabaru,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.07,16.07,Kab. Tabalong,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.13,16.13,Kab. Tanah Bumbu,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.08,16.08,Kab. Tanah Laut,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.09,16.09,Kab. Tapin,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.10,16.10,Kota Banjarbaru,Provinsi Kalimantan Selatan,sudah berhasil
+2026,16.00,16.11,16.11,Kota Banjarmasin,Provinsi Kalimantan Selatan,sudah berhasil
+2026,15.00,15.01,15.01,Kab. Barito Selatan,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.14,15.14,Kab. Barito Timur,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.02,15.02,Kab. Barito Utara,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.11,15.11,Kab. Gunung Mas,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.03,15.03,Kab. Kapuas,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.07,15.07,Kab. Katingan,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.04,15.04,Kab. Kotawaringin Barat,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.05,15.05,Kab. Kotawaringin Timur,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.10,15.10,Kab. Lamandau,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.13,15.13,Kab. Murung Raya,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.12,15.12,Kab. Pulang Pisau,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.08,15.08,Kab. Seruyan,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.09,15.09,Kab. Sukamara,Provinsi Kalimantan Tengah,sudah berhasil
+2026,15.00,15.06,15.06,Kota Palangkaraya,Provinsi Kalimantan Tengah,sudah berhasil
+2026,17.00,17.01,17.01,Kab. Berau,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.04,17.04,Kab. Kutai Barat,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.03,17.03,Kab. Kutai Kartanegara,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.05,17.05,Kab. Kutai Timur,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.15,17.15,Kab. Mahakam Ulu,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.08,17.08,Kab. Paser,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.13,17.13,Kab. Penajam Paser Utara,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.09,17.09,Kota Balikpapan,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.10,17.10,Kota Bontang,Provinsi Kalimantan Timur,sudah berhasil
+2026,17.00,17.11,17.11,Kota Samarinda,Provinsi Kalimantan Timur,sudah berhasil
+2026,34.00,34.01,34.01,Kab. Bulungan,Provinsi Kalimantan Utara,sudah berhasil
+2026,34.00,34.02,34.02,Kab. Malinau,Provinsi Kalimantan Utara,sudah berhasil
+2026,34.00,34.03,34.03,Kab. Nunukan,Provinsi Kalimantan Utara,sudah berhasil
+2026,34.00,34.05,34.05,Kab. Tana Tidung,Provinsi Kalimantan Utara,sudah berhasil
+2026,34.00,34.04,34.04,Kota Tarakan,Provinsi Kalimantan Utara,sudah berhasil
+2026,31.00,31.07,31.07,Kab. Bintan,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.03,31.03,Kab. Karimun,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.02,31.02,Kab. Kepulauan Anambas,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.06,31.06,Kab. Lingga,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.01,31.01,Kab. Natuna,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.04,31.04,Kota Batam,Provinsi Kepulauan Riau,sudah berhasil
+2026,31.00,31.05,31.05,Kota Tanjung Pinang,Provinsi Kepulauan Riau,sudah berhasil
+2026,08.00,08.01,08.01,Kab. Lampung Barat,Provinsi Lampung,sudah berhasil
+2026,08.00,08.02,08.02,Kab. Lampung Selatan,Provinsi Lampung,sudah berhasil
+2026,08.00,08.03,08.03,Kab. Lampung Tengah,Provinsi Lampung,sudah berhasil
+2026,08.00,08.05,08.05,Kab. Lampung Timur,Provinsi Lampung,sudah berhasil
+2026,08.00,08.04,08.04,Kab. Lampung Utara,Provinsi Lampung,sudah berhasil
+2026,08.00,08.13,08.13,Kab. Mesuji,Provinsi Lampung,sudah berhasil
+2026,08.00,08.11,08.11,Kab. Pesawaran,Provinsi Lampung,sudah berhasil
+2026,08.00,08.15,08.15,Kab. Pesisir Barat,Provinsi Lampung,sudah berhasil
+2026,08.00,08.12,08.12,Kab. Pringsewu,Provinsi Lampung,sudah berhasil
+2026,08.00,08.06,08.06,Kab. Tanggamus,Provinsi Lampung,sudah berhasil
+2026,08.00,08.07,08.07,Kab. Tulang Bawang,Provinsi Lampung,sudah berhasil
+2026,08.00,08.14,08.14,Kab. Tulang Bawang Barat,Provinsi Lampung,sudah berhasil
+2026,08.00,08.08,08.08,Kab. Way Kanan,Provinsi Lampung,sudah berhasil
+2026,08.00,08.09,08.09,Kota Bandar Lampung,Provinsi Lampung,sudah berhasil
+2026,08.00,08.10,08.10,Kota Metro,Provinsi Lampung,sudah berhasil
+2026,25.00,25.04,25.04,Kab. Buru,Provinsi Maluku,sudah berhasil
+2026,25.00,25.11,25.11,Kab. Buru Selatan,Provinsi Maluku,sudah berhasil
+2026,25.00,25.08,25.08,Kab. Kepulauan Aru,Provinsi Maluku,sudah berhasil
+2026,25.00,25.01,25.01,Kab. Kepulauan Tanimbar,Provinsi Maluku,sudah berhasil
+2026,25.00,25.10,25.10,Kab. Maluku Barat Daya,Provinsi Maluku,sudah berhasil
+2026,25.00,25.02,25.02,Kab. Maluku Tengah,Provinsi Maluku,sudah berhasil
+2026,25.00,25.03,25.03,Kab. Maluku Tenggara,Provinsi Maluku,sudah berhasil
+2026,25.00,25.06,25.06,Kab. Seram Bagian Barat,Provinsi Maluku,sudah berhasil
+2026,25.00,25.07,25.07,Kab. Seram Bagian Timur,Provinsi Maluku,sudah berhasil
+2026,25.00,25.05,25.05,Kota Ambon,Provinsi Maluku,sudah berhasil
+2026,25.00,25.09,25.09,Kota Tual,Provinsi Maluku,sudah berhasil
+2026,27.00,27.03,27.03,Kab. Halmahera Barat,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.05,27.05,Kab. Halmahera Selatan,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.01,27.01,Kab. Halmahera Tengah,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.04,27.04,Kab. Halmahera Timur,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.06,27.06,Kab. Halmahera Utara,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.07,27.07,Kab. Kepulauan Sula,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.09,27.09,Kab. Pulau Morotai,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.10,27.10,Kab. Pulau Taliabu,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.02,27.02,Kota Ternate,Provinsi Maluku Utara,sudah berhasil
+2026,27.00,27.08,27.08,Kota Tidore Kepulauan,Provinsi Maluku Utara,sudah berhasil
+2026,23.00,23.01,23.01,Kab. Bima,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.02,23.02,Kab. Dompu,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.03,23.03,Kab. Lombok Barat,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.04,23.04,Kab. Lombok Tengah,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.05,23.05,Kab. Lombok Timur,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.10,23.10,Kab. Lombok Utara,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.06,23.06,Kab. Sumbawa,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.09,23.09,Kab. Sumbawa Barat,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.08,23.08,Kota Bima,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,23.00,23.07,23.07,Kota Mataram,Provinsi Nusa Tenggara Barat,sudah berhasil
+2026,24.00,24.01,24.01,Kab. Alor,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.02,24.02,Kab. Belu,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.03,24.03,Kab. Ende,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.04,24.04,Kab. Flores Timur,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.05,24.05,Kab. Kupang,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.06,24.06,Kab. Lembata,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.22,24.22,Kab. Malaka,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.07,24.07,Kab. Manggarai,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.16,24.16,Kab. Manggarai Barat,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.20,24.20,Kab. Manggarai Timur,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.17,24.17,Kab. Nagekeo,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.08,24.08,Kab. Ngada,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.15,24.15,Kab. Rote Ndao,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.21,24.21,Kab. Sabu Raijua,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.09,24.09,Kab. Sikka,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.10,24.10,Kab. Sumba Barat,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.18,24.18,Kab. Sumba Barat Daya,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.19,24.19,Kab. Sumba Tengah,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.11,24.11,Kab. Sumba Timur,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.12,24.12,Kab. Timor Tengah Selatan,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.13,24.13,Kab. Timor Tengah Utara,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,24.00,24.14,24.14,Kota Kupang,Provinsi Nusa Tenggara Timur,sudah berhasil
+2026,26.00,26.18,26.18,Kab. Asmat,Provinsi Papua,sudah berhasil
+2026,26.00,26.01,26.01,Kab. Biak Numfor,Provinsi Papua,sudah berhasil
+2026,26.00,26.16,26.16,Kab. Boven Digoel,Provinsi Papua,sudah berhasil
+2026,26.00,26.29,26.29,Kab. Deiyai,Provinsi Papua,sudah berhasil
+2026,26.00,26.26,26.26,Kab. Dogiyai,Provinsi Papua,sudah berhasil
+2026,26.00,26.28,26.28,Kab. Intan Jaya,Provinsi Papua,sudah berhasil
+2026,26.00,26.02,26.02,Kab. Jayapura,Provinsi Papua,sudah berhasil
+2026,26.00,26.03,26.03,Kab. Jayawijaya,Provinsi Papua,sudah berhasil
+2026,26.00,26.12,26.12,Kab. Keerom,Provinsi Papua,sudah berhasil
+2026,26.00,26.09,26.09,Kab. Kepulauan Yapen,Provinsi Papua,sudah berhasil
+2026,26.00,26.24,26.24,Kab. Lanny Jaya,Provinsi Papua,sudah berhasil
+2026,26.00,26.21,26.21,Kab. Mamberamo Raya,Provinsi Papua,sudah berhasil
+2026,26.00,26.22,26.22,Kab. Mamberamo Tengah,Provinsi Papua,sudah berhasil
+2026,26.00,26.17,26.17,Kab. Mappi,Provinsi Papua,sudah berhasil
+2026,26.00,26.04,26.04,Kab. Merauke,Provinsi Papua,sudah berhasil
+2026,26.00,26.05,26.05,Kab. Mimika,Provinsi Papua,sudah berhasil
+2026,26.00,26.06,26.06,Kab. Nabire,Provinsi Papua,sudah berhasil
+2026,26.00,26.25,26.25,Kab. Nduga,Provinsi Papua,sudah berhasil
+2026,26.00,26.07,26.07,Kab. Paniai,Provinsi Papua,sudah berhasil
+2026,26.00,26.14,26.14,Kab. Pegunungan Bintang,Provinsi Papua,sudah berhasil
+2026,26.00,26.27,26.27,Kab. Puncak,Provinsi Papua,sudah berhasil
+2026,26.00,26.08,26.08,Kab. Puncak Jaya,Provinsi Papua,sudah berhasil
+2026,26.00,26.11,26.11,Kab. Sarmi,Provinsi Papua,sudah berhasil
+2026,26.00,26.20,26.20,Kab. Supiori,Provinsi Papua,sudah berhasil
+2026,26.00,26.15,26.15,Kab. Tolikara,Provinsi Papua,sudah berhasil
+2026,26.00,26.19,26.19,Kab. Waropen,Provinsi Papua,sudah berhasil
+2026,26.00,26.13,26.13,Kab. Yahukimo,Provinsi Papua,sudah berhasil
+2026,26.00,26.23,26.23,Kab. Yalimo,Provinsi Papua,sudah berhasil
+2026,26.00,26.10,26.10,Kota Jayapura,Provinsi Papua,sudah berhasil
+2026,32.00,32.01,32.01,Kab. Fak Fak,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.09,32.09,Kab. Kaimana,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.02,32.02,Kab. Manokwari,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.12,32.12,Kab. Manokwari Selatan,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.10,32.10,Kab. Maybrat,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.13,32.13,Kab. Pegunungan Arfak,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.05,32.05,Kab. Raja Ampat,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.03,32.03,Kab. Sorong,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.06,32.06,Kab. Sorong Selatan,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.11,32.11,Kab. Tambrauw,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.07,32.07,Kab. Teluk Bintuni,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.08,32.08,Kab. Teluk Wondama,Provinsi Papua Barat,sudah berhasil
+2026,32.00,32.04,32.04,Kota Sorong,Provinsi Papua Barat,sudah berhasil
+2026,04.00,04.01,04.01,Kab. Bengkalis,Provinsi Riau,sudah berhasil
+2026,04.00,04.02,04.02,Kab. Indragiri Hilir,Provinsi Riau,sudah berhasil
+2026,04.00,04.03,04.03,Kab. Indragiri Hulu,Provinsi Riau,sudah berhasil
+2026,04.00,04.04,04.04,Kab. Kampar,Provinsi Riau,sudah berhasil
+2026,04.00,04.12,04.12,Kab. Kepulauan Meranti,Provinsi Riau,sudah berhasil
+2026,04.00,04.05,04.05,Kab. Kuantan Singingi,Provinsi Riau,sudah berhasil
+2026,04.00,04.06,04.06,Kab. Pelalawan,Provinsi Riau,sudah berhasil
+2026,04.00,04.07,04.07,Kab. Rokan Hilir,Provinsi Riau,sudah berhasil
+2026,04.00,04.08,04.08,Kab. Rokan Hulu,Provinsi Riau,sudah berhasil
+2026,04.00,04.09,04.09,Kab. Siak,Provinsi Riau,sudah berhasil
+2026,04.00,04.10,04.10,Kota Dumai,Provinsi Riau,sudah berhasil
+2026,04.00,04.11,04.11,Kota Pekanbaru,Provinsi Riau,sudah berhasil
+2026,33.00,33.01,33.01,Kab. Majene,Provinsi Sulawesi Barat,sudah berhasil
+2026,33.00,33.04,33.04,Kab. Mamasa,Provinsi Sulawesi Barat,sudah berhasil
+2026,33.00,33.02,33.02,Kab. Mamuju,Provinsi Sulawesi Barat,sudah berhasil
+2026,33.00,33.06,33.06,Kab. Mamuju Tengah,Provinsi Sulawesi Barat,sudah berhasil
+2026,33.00,33.05,33.05,Kab. Mamuju Utara,Provinsi Sulawesi Barat,sudah berhasil
+2026,33.00,33.03,33.03,Kab. Polewali Mandar,Provinsi Sulawesi Barat,sudah berhasil
+2026,20.00,20.01,20.01,Kab. Bantaeng,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.02,20.02,Kab. Barru,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.03,20.03,Kab. Bone,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.04,20.04,Kab. Bulukumba,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.05,20.05,Kab. Enrekang,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.06,20.06,Kab. Gowa,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.07,20.07,Kab. Jeneponto,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.16,20.16,Kab. Kepulauan Selayar,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.08,20.08,Kab. Luwu,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.13,20.13,Kab. Luwu Timur,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.09,20.09,Kab. Luwu Utara,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.10,20.10,Kab. Maros,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.11,20.11,Kab. Pangkajene Kepulauan,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.14,20.14,Kab. Pinrang,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.17,20.17,Kab. Sidenreng Rappang,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.15,20.15,Kab. Sinjai,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.19,20.19,Kab. Soppeng,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.20,20.20,Kab. Takalar,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.21,20.21,Kab. Tana Toraja,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.25,20.25,Kab. Toraja Utara,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.22,20.22,Kab. Wajo,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.24,20.24,Kota Makassar,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.12,20.12,Kota Palopo,Provinsi Sulawesi Selatan,sudah berhasil
+2026,20.00,20.23,20.23,Kota Pare-pare,Provinsi Sulawesi Selatan,sudah berhasil
+2026,19.00,19.01,19.01,Kab. Banggai,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.02,19.02,Kab. Banggai Kepulauan,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.12,19.12,Kab. Banggai Laut,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.03,19.03,Kab. Buol,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.05,19.05,Kab. Donggala,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.06,19.06,Kab. Morowali,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.13,19.13,Kab Morowali Utara,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.09,19.09,Kab. Parigi Moutong,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.07,19.07,Kab. Poso,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.11,19.11,Kab. Sigi,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.10,19.10,Kab. Tojo Una Una,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.04,19.04,Kab. Toli-Toli,Provinsi Sulawesi Tengah,sudah berhasil
+2026,19.00,19.08,19.08,Kota Palu,Provinsi Sulawesi Tengah,sudah berhasil
+2026,21.00,21.08,21.08,Kab. Bombana,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.01,21.01,Kab. Buton,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.17,21.17,Kab. Buton Selatan,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.16,21.16,Kab. Buton Tengah,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.12,21.12,Kab. Buton Utara,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.03,21.03,Kab. Kolaka,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.14,21.14,Kab. Kolaka Timur,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.10,21.10,Kab. Kolaka Utara,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.02,21.02,Kab. Konawe,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.13,21.13,Kab Konawe Kepulauan,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.07,21.07,Kab. Konawe Selatan,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.11,21.11,Kab. Konawe Utara,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.04,21.04,Kab. Muna,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.15,21.15,Kab. Muna Barat,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.09,21.09,Kab. Wakatobi,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.06,21.06,Kota Baubau,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,21.00,21.05,21.05,Kota Kendari,Provinsi Sulawesi Tenggara,sudah berhasil
+2026,18.00,18.01,18.01,Kab. Bolaang Mongondow,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.15,18.15,Kab. Bolaang Mongondow Selatan,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.14,18.14,Kab. Bolaang Mongondow Timur,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.12,18.12,Kab. Bolaang Mongondow Utara,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.10,18.10,Kab. Kep. Siau Tagulandang Biaro,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.06,18.06,Kab. Kepulauan Talaud,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.02,18.02,Kab. Minahasa,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.07,18.07,Kab. Minahasa Selatan,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.13,18.13,Kab. Minahasa Tenggara,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.09,18.09,Kab. Minahasa Utara,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.03,18.03,Kab. Sangihe,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.04,18.04,Kota Bitung,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.11,18.11,Kota Kotamobagu,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.05,18.05,Kota Manado,Provinsi Sulawesi Utara,sudah berhasil
+2026,18.00,18.08,18.08,Kota Tomohon,Provinsi Sulawesi Utara,sudah berhasil
+2026,03.00,03.02,03.02,Kab. Agam,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.18,03.18,Kab. Dharmasraya,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.03,03.03,Kab. Kepulauan Mentawai,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.01,03.01,Kab. Limapuluh Kota,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.04,03.04,Kab. Padang Pariaman,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.05,03.05,Kab. Pasaman,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.17,03.17,Kab. Pasaman Barat,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.06,03.06,Kab. Pesisir Selatan,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.07,03.07,Kab. Sijunjung,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.08,03.08,Kab. Solok,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.19,03.19,Kab. Solok Selatan,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.09,03.09,Kab. Tanah Datar,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.10,03.10,Kota Bukit Tinggi,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.12,03.12,Kota Padang,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.11,03.11,Kota Padang Panjang,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.16,03.16,Kota Pariaman,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.13,03.13,Kota Payakumbuh,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.14,03.14,Kota Sawahlunto,Provinsi Sumatera Barat,sudah berhasil
+2026,03.00,03.15,03.15,Kota Solok,Provinsi Sumatera Barat,sudah berhasil
+2026,06.00,06.11,06.11,Kab. Banyuasin,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.15,06.15,Kab. Empat Lawang,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.01,06.01,Kab. Lahat,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.04,06.04,Kab. Muara Enim,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.02,06.02,Kab. Musi Banyuasin,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.03,06.03,Kab. Musi Rawas,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.17,06.17,Kab Musi Rawas Utara,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.12,06.12,Kab. Ogan Ilir,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.05,06.05,Kab. Ogan Komering Ilir,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.06,06.06,Kab. Ogan Komering Ulu,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.14,06.14,Kab. OKU Selatan,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.13,06.13,Kab. OKU Timur,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.16,06.16,Kab. Penukal Abab Lematang Ilir,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.10,06.10,Kota Lubuk Linggau,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.09,06.09,Kota Pagar Alam,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.07,06.07,Kota Palembang,Provinsi Sumatera Selatan,sudah berhasil
+2026,06.00,06.08,06.08,Kota Prabumulih,Provinsi Sumatera Selatan,sudah berhasil
+2026,02.00,02.01,02.01,Kab. Asahan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.26,02.26,Kab. Batu Bara,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.02,02.02,Kab. Dairi,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.03,02.03,Kab. Deli Serdang,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.23,02.23,Kab. Humbang Hasundutan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.04,02.04,Kab. Karo,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.05,02.05,Kab. Labuhanbatu,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.29,02.29,Kab. Labuhanbatu Selatan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.30,02.30,Kab. Labuhanbatu Utara,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.06,02.06,Kab. Langkat,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.07,02.07,Kab. Mandailing Natal,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.08,02.08,Kab. Nias,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.32,02.32,Kab. Nias Barat,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.22,02.22,Kab. Nias Selatan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.31,02.31,Kab. Nias Utara,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.27,02.27,Kab. Padang Lawas,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.28,02.28,Kab. Padang Lawas Utara,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.21,02.21,Kab. Pakpak Bharat,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.25,02.25,Kab. Samosir,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.24,02.24,Kab. Serdang Bedagai,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.09,02.09,Kab. Simalungun,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.10,02.10,Kab. Tapanuli Selatan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.11,02.11,Kab. Tapanuli Tengah,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.12,02.12,Kab. Tapanuli Utara,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.13,02.13,Kab. Toba Samosir,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.14,02.14,Kota Binjai,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.33,02.33,Kota Gunungsitoli,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.15,02.15,Kota Medan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.20,02.20,Kota Padang Sidempuan,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.16,02.16,Kota Pematang Siantar,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.17,02.17,Kota Sibolga,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.18,02.18,Kota Tanjung Balai,Provinsi Sumatera Utara,sudah berhasil
+2026,02.00,02.19,02.19,Kota Tebing Tinggi,Provinsi Sumatera Utara,sudah berhasil

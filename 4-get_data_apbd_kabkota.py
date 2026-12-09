@@ -5,7 +5,7 @@ from time import perf_counter
 
 # Start time for performance measurement
 start_time = perf_counter()
-tahun = 2018
+tahun = 2026
 print('Bismillah. Perkiraan berjalan 40-60 detik. Mohon tunggu.')
 
 # Disable SSL warnings and initialize session
